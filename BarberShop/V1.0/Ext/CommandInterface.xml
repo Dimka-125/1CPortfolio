@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CommandInterface xmlns="http://v8.1c.ru/8.3/xcf/extrnprops" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<SubsystemsOrder>
+		<Subsystem>Subsystem.Покупки</Subsystem>
+		<Subsystem>Subsystem.Продажи</Subsystem>
+		<Subsystem>Subsystem.Персонал</Subsystem>
+		<Subsystem>Subsystem.Сервис</Subsystem>
+		<Subsystem>Subsystem.Настройки</Subsystem>
+		<Subsystem>Subsystem.НСИИАдминистрирование</Subsystem>
+		<Subsystem>29bc0a50-c259-43c1-8e22-f92c8fb2cfbe</Subsystem>
+		<Subsystem>31872221-9dae-43c4-9743-7ff49f420b0b</Subsystem>
+		<Subsystem>52ef63ab-3df8-4aae-8a0c-4f917748d511</Subsystem>
+		<Subsystem>7544da87-e257-4ee9-be65-05694e1d6bb4</Subsystem>
+		<Subsystem>7972bca5-e434-4965-a0b9-9d2c3f821655</Subsystem>
+		<Subsystem>bb788d0a-3007-4ade-96b5-fdcaebaaa099</Subsystem>
+		<Subsystem>7086442e-a505-4a86-8a79-ff01b4cf5ca4</Subsystem>
+	</SubsystemsOrder>
+</CommandInterface>

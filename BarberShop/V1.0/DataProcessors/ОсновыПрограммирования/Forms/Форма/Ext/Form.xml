@@ -1,0 +1,179 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<Button name="ПередачаПараметраПоСсылке" id="1">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ПередачаПараметраПоСсылке</CommandName>
+			<ExtendedTooltip name="ПередачаПараметраПоСсылкеРасширеннаяПодсказка" id="2"/>
+		</Button>
+		<Button name="ПередачаПараметраПоЗначению" id="3">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ПередачаПараметраПоЗначению</CommandName>
+			<ExtendedTooltip name="ПередачаПараметраПоЗначениюРасширеннаяПодсказка" id="4"/>
+		</Button>
+		<Button name="РаботаСоСпискамиИТаблицамиЗначений" id="5">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.РаботаСоСпискамиИТаблицамиЗначений</CommandName>
+			<ExtendedTooltip name="РаботаСоСпискамиИТаблицамиЗначенийРасширеннаяПодсказка" id="6"/>
+		</Button>
+		<Button name="РаботаСоСпискомЗначенийАсинх" id="7">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.РаботаСоСпискомЗначенийАсинх</CommandName>
+			<ExtendedTooltip name="РаботаСоСпискомЗначенийАсинхРасширеннаяПодсказка" id="8"/>
+		</Button>
+		<Button name="АсинхроннаяФункциСИсключением" id="9">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.АсинхроннаяФункциСИсключением</CommandName>
+			<ExtendedTooltip name="АсинхроннаяФункциСИсключениемРасширеннаяПодсказка" id="10"/>
+		</Button>
+		<Button name="ПосмотретьСтруктуруХраненияТаблицСУБД" id="11">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ПосмотретьСтруктуруХраненияТаблицСУБД</CommandName>
+			<ExtendedTooltip name="ПосмотретьСтруктуруХраненияТаблицСУБДРасширеннаяПодсказка" id="12"/>
+		</Button>
+		<Button name="ПосмотретьСтруктуруХраненияИндексов" id="13">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ПосмотретьСтруктуруХраненияИндексов</CommandName>
+			<ExtendedTooltip name="ПосмотретьСтруктуруХраненияИндексовРасширеннаяПодсказка" id="14"/>
+		</Button>
+		<Button name="ОбходГруппировокЗапроса" id="15">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ОбходГруппировокЗапроса</CommandName>
+			<ExtendedTooltip name="ОбходГруппировокЗапросаРасширеннаяПодсказка" id="16"/>
+		</Button>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ОсновыПрограммирования</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПередачаПараметраПоСсылке" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Передача параметра по ссылке</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Передача параметра по ссылке</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПередачаПараметраПоСсылке</Action>
+		</Command>
+		<Command name="ПередачаПараметраПоЗначению" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Передача параметра по значению</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Передача параметра по значению</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПередачаПараметраПоЗначению</Action>
+		</Command>
+		<Command name="РаботаСоСпискамиИТаблицамиЗначений" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Работа со списками и таблицами значений</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Работа со списками и таблицами значений</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РаботаСоСпискамиИТаблицамиЗначений</Action>
+		</Command>
+		<Command name="РаботаСоСпискомЗначенийАсинх" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Работа со списком значений асинх</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Работа со списком значений асинх</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>РаботаСоСпискомЗначенийАсинх</Action>
+		</Command>
+		<Command name="АсинхроннаяФункциСИсключением" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Асинхронная функци с исключением</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Асинхронная функци с исключением</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>АсинхроннаяФункциСИсключением</Action>
+		</Command>
+		<Command name="ПосмотретьСтруктуруХраненияТаблицСУБД" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Посмотреть структуру хранения таблиц СУБД</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Посмотреть структуру хранения таблиц СУБД</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПосмотретьСтруктуруХраненияТаблицСУБД</Action>
+		</Command>
+		<Command name="ПосмотретьСтруктуруХраненияИндексов" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Посмотреть структуру хранения индексов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Посмотреть структуру хранения индексов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПосмотретьСтруктуруХраненияИндексов</Action>
+		</Command>
+		<Command name="ОбходГруппировокЗапроса" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обход группировок запроса</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обход группировок запроса</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбходГруппировокЗапроса</Action>
+		</Command>
+	</Commands>
+</Form>
